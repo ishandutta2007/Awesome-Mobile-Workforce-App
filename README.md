@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Workforce-App/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Workforce-App?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Workforce-App/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Workforce-App?style=flat-square&logo=github&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-Workforce-App/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Mobile-Workforce-App?style=flat-square&logo=github&color=blue" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-Workforce-App/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Mobile-Workforce-App?style=flat-square&logo=github&color=red" alt="GitHub Issues"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-Workforce-App/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Mobile-Workforce-App?style=flat-square&color=green" alt="License"/></a>
@@ -51,7 +51,7 @@ The **Mobile Workforce Management (MWM) market** is estimated at **$8.5–10.2 b
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Description | Tech Stack | License |
+| GitHub_Stars | Project | Description | Tech Stack | License |
 |-------|---------|-------------|------------|---------|
 | [![Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&label=Stars&color=white)](https://github.com/frappe/hrms/stargazers) | **[Frappe HR (Mobile App & PWA)](https://github.com/frappe/hrms)** | 100% open-source HR & payroll with installable mobile app/PWA for geolocation check-in/out, leave approvals, expense claims, salary slips | Python (Frappe), React Native, PWA | GPL-3.0 |
 | [![Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&label=Stars&color=white)](https://github.com/horilla/horilla-hr/stargazers) | **[Horilla HR Mobile](https://github.com/horilla/horilla-hr)** | Open-source Flutter mobile client + LGPL-2.1 Django HRMS backend for mobile attendance, face detection, leave requests, payslips | Flutter, Django, PostgreSQL | LGPL-2.1 |
@@ -76,7 +76,7 @@ The **Mobile Workforce Management (MWM) market** is estimated at **$8.5–10.2 b
 
 ### 🌟 Additional Strong Open-Source Options
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Stars](https://img.shields.io/github/stars/SourishBiswas23/Employee-Management-App?style=social&label=Stars&color=white)](https://github.com/SourishBiswas23/Employee-Management-App/stargazers) | **[Employee-Management-App (Flutter Hive)](https://github.com/SourishBiswas23/Employee-Management-App)** | Offline-first Flutter employee directory & mobile CRUD management with Hive local storage |
 | [![Stars](https://img.shields.io/github/stars/sahariardev/React-Native-Manager-App?style=social&label=Stars&color=white)](https://github.com/sahariardev/React-Native-Manager-App/stargazers) | **[React-Native-Manager-App](https://github.com/sahariardev/React-Native-Manager-App)** | Starter mobile HR template with React Native + Spring Boot REST API |
@@ -92,7 +92,7 @@ The **Mobile Workforce Management (MWM) market** is estimated at **$8.5–10.2 b
 
 1. **Fork** the repo 🍴
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include:** name, link, 1–2 sentence description, pricing/free-tier (SaaS), stars (OSS), tech stack, license
+3. **Include:** name, link, 1–2 sentence description, pricing/free-tier (SaaS), GitHub_Stars (OSS), tech stack, license
 4. **Submit PR** with a short explanation ✨
 
 ---
